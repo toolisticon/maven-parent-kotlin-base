@@ -7,7 +7,7 @@
 
   <groupId>io.toolisticon.maven.parent</groupId>
   <artifactId>maven-parent-kotlin-base</artifactId>
-  <version>2026.11.1-SNAPSHOT</version>
+  <version>2026.12.0-SNAPSHOT</version>
 
   <name>Maven Parent - Kotlin Base</name>
   <description>Maven parent for a holistic kotlin lib project.</description>
@@ -50,8 +50,8 @@
     <kotlin.compiler.languageVersion>2.2</kotlin.compiler.languageVersion>
     <kotlin.compiler.incremental>${kp.compile.useIncrementalKotlinCompiler}</kotlin.compiler.incremental>
     <kotlin.compiler.jvmTarget>${java.version}</kotlin.compiler.jvmTarget>
-    <java.version>17</java.version>
-    <jdk.version>17</jdk.version>
+    <java.version>21</java.version>
+    <jdk.version>${java.version}</jdk.version>
     <kotlinx-serialization.version>1.13.0</kotlinx-serialization.version>
     <kotlinx-coroutines.version>1.11.0</kotlinx-coroutines.version>
     <!-- endregion [LANGUAGE VERSIONS] -->
