@@ -5,7 +5,7 @@ A common maven parent for usage in kotlin library or application projects.
 [![stable](https://img.shields.io/badge/lifecycle-STABLE-green.svg)](https://github.com/holisticon#open-source-lifecycle)
 [![Build Status](https://github.com/toolisticon/maven-parent-kotlin-base/workflows/Development%20branches/badge.svg)](https://github.com/toolisticon/maven-parent-kotlin-base/actions)
 [![sponsored](https://img.shields.io/badge/sponsoredBy-Holisticon-RED.svg)](https://holisticon.de/)
-[![Kotlin](https://img.shields.io/badge/kotlin-2.4.21-blue.svg?logo=kotlin)](http://kotlinlang.org)
+[![Kotlin](https://img.shields.io/badge/Kotlin-2.5.0-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org)
 [![Maven Central Version](https://img.shields.io/maven-central/v/io.toolisticon.maven.parent/maven-parent-kotlin-base)](https://central.sonatype.com/artifact/io.toolisticon.maven.parent/maven-parent-kotlin-base)
 
 ## About
@@ -52,8 +52,8 @@ are included.
 
 | Type                  | Version  | Info                                      |
 |-----------------------|----------|-------------------------------------------|
-| kotlin                | `2.4.21` | used in kotlin compiler und kotlin libs.  |
-| java                  | `17`     | compile target                            |
+| kotlin                | `2.5.0`  | used in kotlin compiler und kotlin libs.  |
+| java                  | `21`     | compile target                            |
 | kotlinx-coroutines    | `1.11.0` | all BOM libs explicitly listed            |
 | kotlinx-serialization | `1.13.0` | all BOM libs explicitly listed            |
 | [kotlin-logging](https://github.com/oshai/kotlin-logging)    | `8.0.7`  | logging support                           |
@@ -80,7 +80,7 @@ see [official plugins](https://maven.apache.org/plugins/index.html)
 | Plugin                                                                                                                    | Version  | Info                                        |
 |---------------------------------------------------------------------------------------------------------------------------|----------|---------------------------------------------|
 | [maven-compiler](https://maven.apache.org/plugins/maven-compiler-plugin/)                                                 | `3.16.0` | disabling java compiler for kotlin projects |
-| [kotlin-maven-plugin](https://kotlinlang.org/docs/maven.html)                                                             | `2.4.21` | kotlin compiler plugin                      |
+| [kotlin-maven-plugin](https://kotlinlang.org/docs/maven.html)                                                             | `2.5.0`  | kotlin compiler plugin                      |
 | [maven-javadoc](https://maven.apache.org/plugins/maven-javadoc-plugin/)                                                   | `3.12.0` | include javadoc                             |
 | [dokka](https://kotlinlang.org/docs/dokka-maven.html#apply-dokka)                                                         | `2.3.1`  | use dokka for javadoc                       |
 | [avro-maven](https://avro.apache.org/docs/1.12.0/getting-started-java/)                                                   | `1.12.2` | avro code generation                        |
