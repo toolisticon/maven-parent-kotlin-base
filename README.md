@@ -67,7 +67,7 @@ are included.
 | logback-classic       | `1.6.8`  | logging              |
 | slf4j                 | `2.0.20` | logging              |
 | assertj               | `3.27.7` | bom, test assertions |
-| awaitility            | `4.3.0`  | async testing        |
+| awaitility            | `4.4.0`  | async testing        |
 | equalsverifier        | `4.5.2`    | test                 |
 | jgiven                | `3.0.0`  | BDD testing          |
 | junit                 | `6.1.3`  | bom, unit testing    |
@@ -82,30 +82,30 @@ see [official plugins](https://maven.apache.org/plugins/index.html)
 | [maven-compiler](https://maven.apache.org/plugins/maven-compiler-plugin/)                                                 | `3.16.0` | disabling java compiler for kotlin projects |
 | [kotlin-maven-plugin](https://kotlinlang.org/docs/maven.html)                                                             | `2.4.21` | kotlin compiler plugin                      |
 | [maven-javadoc](https://maven.apache.org/plugins/maven-javadoc-plugin/)                                                   | `3.12.0` | include javadoc                             |
-| [dokka](https://kotlinlang.org/docs/dokka-maven.html#apply-dokka)                                                         | `2.3.0`  | use dokka for javadoc                       |
+| [dokka](https://kotlinlang.org/docs/dokka-maven.html#apply-dokka)                                                         | `2.3.1`  | use dokka for javadoc                       |
 | [avro-maven](https://avro.apache.org/docs/1.12.0/getting-started-java/)                                                   | `1.12.2` | avro code generation                        |
 | [maven-clean](https://maven.apache.org/plugins/maven-clean-plugin/)                                                       | `3.5.0`  | clean project                               |
 | [maven-dependency](https://maven.apache.org/plugins/maven-dependency-plugin/)                                             | `3.11.0` | check/update dependency versions            |
 | [maven-deploy](https://maven.apache.org/plugins/maven-deploy-plugin/)                                                     | `3.2.0`  | -                                           |
 | [maven-enforcer](https://maven.apache.org/enforcer/maven-enforcer-plugin/)                                                | `3.7.0`  | enforce project setup                       |
-| [maven-failsafe](https://maven.apache.org/surefire/maven-failsafe-plugin/)                                                | `3.6.1`  | testing                                     |
+| [maven-failsafe](https://maven.apache.org/surefire/maven-failsafe-plugin/)                                                | `3.7.0`  | testing                                     |
 | [maven-gpg](https://maven.apache.org/plugins/maven-gpg-plugin/)                                                           | `3.2.8`  | sign artifacts for release                  |
 | [maven-install](https://maven.apache.org/plugins/maven-install-plugin/)                                                   | `3.2.0`  | -                                           |
 | [maven-jar-plugin](https://maven.apache.org/plugins/maven-jar-plugin/)                                                    | `3.5.1`  | -                                           |
 | [maven-resources](https://maven.apache.org/plugins/maven-resources-plugin/)                                               | `3.5.0`  | filter resources                            |
 | [maven-source](https://maven.apache.org/plugins/maven-source-plugin/)                                                     | `3.4.0`  | add sources to artifacts                    |
-| [maven-surefire](https://maven.apache.org/surefire/maven-surefire-plugin/)                                                | `3.6.1`  | testing                                     |
+| [maven-surefire](https://maven.apache.org/surefire/maven-surefire-plugin/)                                                | `3.7.0`  | testing                                     |
 | [directory-maven-plugin](https://github.com/hazendaz/directory-maven-plugin)                                              | `1.3.0`  | expose root dir for multimudule             | 
-| [build-helper](https://www.mojohaus.org/build-helper-maven-plugin/)                                                       | `3.8.0`  | define source directories                   |
+| [build-helper](https://www.mojohaus.org/build-helper-maven-plugin/)                                                       | `3.9.0`  | define source directories                   |
 | [gitflow-maven](https://aleksandr-m.github.io/gitflow-maven-plugin/)                                                      | `1.21.0` | gitflow relase master/develop/release       |
 | [jacoco-maven](https://www.eclemma.org/jacoco/trunk/doc/maven.html)                                                       | `0.8.16` | test reports                                |
 | [jgiven-maven](https://jgiven.org/userguide/#_maven)                                                                      | `2.0.3`  | jgiven test reports                         |
-| [openapi-generator](https://github.com/OpenAPITools/openapi-generator/tree/master/modules/openapi-generator-maven-plugin) | `7.27.0` | openapi/swagger code generation             |
-| [properties-maven](https://www.mojohaus.org/properties-maven-plugin/)                                                     | `1.4.0`  | generate build properties for project       |
-| [versions-maven](https://www.mojohaus.org/versions/versions-maven-plugin/index.html)                                      | `2.25.2` | modify versions of project                  |
+| [openapi-generator](https://github.com/OpenAPITools/openapi-generator/tree/master/modules/openapi-generator-maven-plugin) | `7.28.0` | openapi/swagger code generation             |
+| [properties-maven](https://www.mojohaus.org/properties-maven-plugin/)                                                     | `1.5.0`  | generate build properties for project       |
+| [versions-maven](https://www.mojohaus.org/versions/versions-maven-plugin/index.html)                                      | `2.26.0` | modify versions of project                  |
 | [central-publishing](https://central.sonatype.org/publish/publish-portal-maven/)            | `0.12.0` | release on maven central                    |
 | [maven-wrapper](https://maven.apache.org/wrapper/maven-wrapper-plugin/plugin-info.html)                                   | `3.3.4`  | execute maven without central installation  |
-| [flatten-maven](https://www.mojohaus.org/flatten-maven-plugin/)                                                           | `1.8.0`  | flatten the released pom                    |
+| [flatten-maven](https://www.mojohaus.org/flatten-maven-plugin/)                                                           | `1.10.1` | flatten the released pom                    |
 
 ## Release a new version
 
