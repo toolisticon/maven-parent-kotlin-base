@@ -67,7 +67,7 @@ are included.
 | logback-classic       | `1.6.8`  | logging              |
 | slf4j                 | `2.0.20` | logging              |
 | assertj               | `3.27.7` | bom, test assertions |
-| awaitility            | `4.4.0`  | async testing        |
+| awaitility            | `4.4.1`  | async testing        |
 | equalsverifier        | `4.5.2`    | test                 |
 | jgiven                | `3.0.0`  | BDD testing          |
 | junit                 | `6.1.3`  | bom, unit testing    |
