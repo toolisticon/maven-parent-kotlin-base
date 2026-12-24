@@ -93,7 +93,7 @@ see [official plugins](https://maven.apache.org/plugins/index.html)
 | [maven-install](https://maven.apache.org/plugins/maven-install-plugin/)                                                   | `3.2.0`  | -                                           |
 | [maven-jar-plugin](https://maven.apache.org/plugins/maven-jar-plugin/)                                                    | `3.5.1`  | -                                           |
 | [maven-resources](https://maven.apache.org/plugins/maven-resources-plugin/)                                               | `3.5.0`  | filter resources                            |
-| [maven-source](https://maven.apache.org/plugins/maven-source-plugin/)                                                     | `3.4.0`  | add sources to artifacts                    |
+| [maven-source](https://maven.apache.org/plugins/maven-source-plugin/)                                                     | `3.5.0`  | add sources to artifacts                    |
 | [maven-surefire](https://maven.apache.org/surefire/maven-surefire-plugin/)                                                | `3.7.0`  | testing                                     |
 | [directory-maven-plugin](https://github.com/hazendaz/directory-maven-plugin)                                              | `1.3.0`  | expose root dir for multimudule             | 
 | [build-helper](https://www.mojohaus.org/build-helper-maven-plugin/)                                                       | `3.9.0`  | define source directories                   |
